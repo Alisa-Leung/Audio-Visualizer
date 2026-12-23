@@ -72,10 +72,7 @@ audio::-webkit-media-controls-time-remaining-display {
 
 #canvas {
     display: block;
-    width: min(600px, 85vw, 65vh);
-    height: auto;
-    aspect-ratio: 1 / 1;
+    width: 100vw;
+    height: 80vh;
     filter: drop-shadow(0 0 12px #F5aFCB30);
-    border: 1px solid var(--mauve);
-    border-radius: 8px;
 }
