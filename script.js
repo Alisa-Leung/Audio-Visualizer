@@ -43,14 +43,16 @@ function draw() {
     ctx.globalAlpha = 0.3;
     ctx.lineWidth = 1;
     ctx.stroke()
-    ctx.globlAlpha = 1;
-    for (let i = 0; i < data.length; i++) {
+    ctx.globalAlpha = 1;
+    const gradient = ctx.createLinearGradient(0, 0, canvas.width, 0);
+    gradient.addColorStop(0, "#8D79C7");
+    gradient.addColorStop(0.25, "#829FE8");
+    gradient.addColorStop(0.5, "#D5B5F0");
+    gradient.addColorStop(0.75, "#F29BC2");
+    gradient.addColorStop(1, "#D96B9B");
+    ctx.fillStyle = gradient;
+    for (let i = 0; i < barCount; i++) {
         const height = Math.pow((data[i] / 255), 3) * (canvas.height / 2) * 0.9;
-        const gradient = ctx.createLinearGradient(0, centerY - height, 0, centerY + height);
-        gradient.addColorStop(0, "#BFA5D9");
-        gradient.addColorStop(0.5, "#FFF0F5");
-        gradient.addColorStop(1, "#F5AFCB");
-        ctx.fillStyle = gradient;
         ctx.fillRect(
             i * barWidth,
             centerY - height,

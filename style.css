@@ -13,6 +13,7 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    font-family: "Braah One";
 }
 
 body {
@@ -46,6 +47,7 @@ body {
     margin-right: 12px;
     margin-top: 4px;
     cursor: pointer;
+    font-family: "Braah One";
     transition: 0.2s ease;
 }
 
