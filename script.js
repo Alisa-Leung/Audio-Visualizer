@@ -8,7 +8,7 @@ let analyzer;
 let data;
 
 file.onchange = () => {
-    if (!file.isDefaultNamespace.length) return;
+    if (!file.files.length) return;
     audio.src = URL.createObjectURL(file.files[0]);
 }
 

@@ -1,0 +1,81 @@
+:root {
+    --midnight: #29233B;
+    --blush: #F6C6D8;
+    --lilac: #E8C9F5;
+    --periwinkle: #C9D8FA;
+    --peach: #FFE0C7;
+    --pink-white: #FFF0F5;
+    --mauve: #BFA5D9;
+    --rose: #F5AFCB;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    width: 100%;
+    background: var(--midnight);
+    color: var(--pink-white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: ceter;
+    gap: 20px;
+    overflow: hidden;
+    padding: 40px;
+}
+
+#file{
+    display: block;
+    color: var(--pink-white);
+    font-family: inherit;
+    font-size: 13px;
+    max-width: 90%;
+}
+
+#file::file-selector-button {
+    background: transparent;
+    color: var(--blush);
+    border: 1px solid var(--mauve);
+    border-radius: 8px;
+    padding: 9px 18px;
+    margin-right: 12px;
+    margin-top: 4px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+#file::file-selector-button:hover {
+    background: #F6C6D820;
+    box-shadow: 0 0 12px #F6C6D840;
+    transform: translateY(-2px);
+}
+
+audio {
+    display: block;
+    width: min(400px, 85vw);
+    height: 36px;
+}
+
+audio::-webkit-media-controls-panel {
+    background-color: var(--pink-white);
+}
+
+audio::-webkit-media-controls-current-time-display,
+audio::-webkit-media-controls-time-remaining-display {
+    color: var(--midnight);
+}
+
+#canvas {
+    display: block;
+    width: min(600px, 85vw, 65vh);
+    height: auto;
+    aspect-ratio: 1 / 1;
+    filter: drop-shadow(0 0 12px #F5aFCB30);
+    border: 1px solid var(--mauve);
+    border-radius: 8px;
+}
